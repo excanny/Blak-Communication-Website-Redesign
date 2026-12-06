@@ -79,7 +79,9 @@
 
         /* Spotlight video */
         .spotlight-video-wrap { position:relative; padding-top:56.25%; background:#000; }
-        .spotlight-video-wrap video { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; }
+        .spotlight-video-wrap video,
+        .spotlight-video-wrap iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+        .spotlight-video-wrap video { object-fit:cover; }
 
         /* Testimonial card */
         .testimonial-card { position:relative; }
@@ -306,13 +308,14 @@
             <!-- Video -->
             <div class="reveal">
                 <div class="spotlight-video-wrap border-4 border-dark shadow-[12px_12px_0_#0A0E27]">
-                    <iframe 
-                        src="https://www.youtube.com/embed/TG-ScYr45Vw?enablejsapi=1" 
-                        title="Sheer Gleam Campaign" 
-                        frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/TG-ScYr45Vw?playsinline=1&rel=0&modestbranding=1"
+                        title="Sheer Gleam Campaign"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
                         allowfullscreen
-                        class="w-full h-full">
+                        loading="lazy"
+                        class="border-0 bg-black">
                     </iframe>
                 </div>
             </div>
